@@ -1,0 +1,1 @@
+console.log("Research Map of India loaded successfully!");
