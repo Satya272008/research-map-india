@@ -1,16 +1,117 @@
-body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f7fa;
+/* ---------- General ---------- */
+
+* {
     margin: 0;
-    padding: 40px;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f7fa;
+    color: #222;
+}
+
+/* ---------- Header ---------- */
+
+header {
+    background-color: #0B3D91;
+    color: white;
+
+    padding: 20px 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+
+    margin-left: 20px;
+
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #FFD54F;
+}
+
+/* ---------- Hero Section ---------- */
+
+.hero {
+
     text-align: center;
+
+    padding: 60px 20px;
+
 }
 
-h1 {
-    color: #0b5394;
+.hero h2 {
+
+    font-size: 38px;
+
+    margin-bottom: 20px;
+
 }
 
-p {
+.hero p {
+
     font-size: 18px;
-    color: #333;
+
+    margin-bottom: 30px;
+
+}
+
+select {
+
+    padding: 12px;
+
+    font-size: 16px;
+
+    width: 280px;
+
+}
+
+/* ---------- Map Placeholder ---------- */
+
+.map-section {
+
+    display: flex;
+
+    justify-content: center;
+
+    padding: 40px;
+
+}
+
+#map {
+
+    width: 900px;
+
+    height: 500px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+
+}
+
+/* ---------- Footer ---------- */
+
+footer {
+
+    background: #0B3D91;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+
 }

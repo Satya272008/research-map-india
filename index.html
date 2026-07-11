@@ -3,15 +3,83 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Research Map of India</title>
+
+    <title>Indian Research Institution Explorer</title>
+
+    <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+/>
 
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <h1>Research Map of India</h1>
+    <!-- Header -->
+    <header>
+        <h1>Indian Research Institution Explorer</h1>
 
-    <p>Welcome! This website will help you explore research institutions across India.</p>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Help</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <section class="hero">
+
+            <h2>Explore India's Research Ecosystem</h2>
+
+            <p>
+                Discover research institutions across India by selecting an organisation.
+            </p>
+
+            <label for="organisation">
+                Choose an Organisation
+            </label>
+
+            <select id="organisation">
+
+                <option selected disabled>
+                Select an Organisation
+                </option>
+
+                <option>CSIR</option>
+                <option>ICMR</option>
+                <option>IIT</option>
+                <option>IISER</option>
+                <option>DRDO</option>
+                <option>ISRO</option>
+                <option>AIIMS</option>
+
+            </select>
+
+        </section>
+
+        <section class="map-section">
+
+            <div id="map"></div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 Indian Research Institution Explorer
+        </p>
+
+    </footer>
+
+    <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js">
+</script>
 
     <script src="script.js"></script>
 

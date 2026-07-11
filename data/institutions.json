@@ -1,0 +1,20 @@
+[
+    {
+        "name": "CSIR - Central Drug Research Institute",
+        "organisation": "CSIR",
+        "city": "Lucknow",
+        "state": "Uttar Pradesh",
+        "latitude": 26.9124,
+        "longitude": 80.9420,
+        "website": "https://www.cdri.res.in"
+    },
+    {
+        "name": "CSIR - Centre for Cellular and Molecular Biology",
+        "organisation": "CSIR",
+        "city": "Hyderabad",
+        "state": "Telangana",
+        "latitude": 17.4574,
+        "longitude": 78.4378,
+        "website": "https://www.ccmb.res.in"
+    }
+]
